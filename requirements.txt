@@ -1,0 +1,10 @@
+Requirements (taken from imports):
+
+numpy
+matplotlib.pyplot
+pandas
+seaborn
+tensorflow
+keras
+sklearn
+scipy.stats
