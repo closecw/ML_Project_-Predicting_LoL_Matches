@@ -5,9 +5,9 @@ An academic project done as part of the final for MSCS 335: Machine Learning, a 
 
 This repository is a personal repository for record-keeping and display purposes. Minimal changes will be made to any files.
 
-My contributions to the project include dataset cleaning, developing all models for logistic regression and neural networks, 
+My contributions to the project include exploratory data analysis, developing all models for logistic regression and neural networks, 
 and writing a significant amount of the final paper and presentation. 
-Other people's contributions to the main notebook are listed in the header of their respective sections. 
+Other people's contributions to the main Jupyter notebook are listed in the header of their respective sections. 
 
 ## Overview
 As esports grow nationally and globally in popularity, so do the communities associated with
